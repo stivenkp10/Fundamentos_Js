@@ -1,0 +1,17 @@
+/* Estilos para la textarea principal */
+#catchKey {
+    width: 300px;
+    height: 150p;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 16px;
+} 
+/* estilos para la textarea de solo lectura */
+#readKey {
+    width: 300;
+    height: 150;
+    border: 1px solid gray;
+    font-size: 16px;
+    background-color: #f5f5f5; 
+    color: #555;
+}
